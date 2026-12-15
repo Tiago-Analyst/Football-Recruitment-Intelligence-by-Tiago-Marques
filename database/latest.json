@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "version": "47904267081",
-  "published_at": "2026-12-07T19:51:54.177275+00:00",
+  "version": "49443561138",
+  "published_at": "2026-12-15T02:04:28.944702+00:00",
   "filename": "football_recruitment.duckdb",
-  "size_bytes": 35139584,
-  "sha256": "81fb726b2a4732daa189a7dcdf03da69849de23aa22653367a2deaf7928feac4",
+  "size_bytes": 35401728,
+  "sha256": "fc228cc2d42a6dbd16b04fa7a4052b9e039280c37056113e438c352c2325773d",
   "download_url": "https://github.com/Tiago-Analyst/Football-Recruitment-Intelligence-by-Tiago-Marques/releases/download/data-latest/football_recruitment.duckdb"
 }
